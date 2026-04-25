@@ -1,0 +1,7 @@
+PubSubClient@2.8.0
+tanakamasayuki/TensorFlowLite_ESP32@1.0.0
+ArduinoHttpClient
+adafruit/Adafruit NeoPixel @ ^1.15.4
+DHT20
+ArduinoJson
+Thingsboard@0.13.0
